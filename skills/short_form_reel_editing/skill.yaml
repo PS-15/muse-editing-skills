@@ -1,0 +1,8 @@
+name: short_form_reel_editing
+title: "Short-Form Reel Editing"
+description: "Write and check shootable reel scripts at filming pace, then edit talking-head or faceless voiceover clips into a finished vertical reel grounded in saved references, a locked natural voice and recorded style defaults."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
